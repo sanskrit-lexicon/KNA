@@ -2,9 +2,9 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24054827.svg)](https://doi.org/10.5281/zenodo.24054827)
 
-_Created: 21-02-2026 · Last updated: 08-11-2026_
+_Created: 21-02-2026 · Last updated: 27-12-2026_
 
-This repository is part of the [Cologne Digital Sanskrit Lexicons](https://www.sanskrit-lexicon.uni-koeln.de/) project. It tracks corrections and enhancements for the digitization of Friedrich Knauer's *Sanskrit-Russian Vocabulary* (1908), a 3,271-entry Sanskrit-Russian lexicon extracted from his *Учебник санскритского языка* (Sanskrit Manual). The source file lives in the `csl-orig` sibling repository; this repo holds documentation, citation metadata, and issue tracking.
+This repository is part of the [Cologne Digital Sanskrit Lexicons](https://www.sanskrit-lexicon.uni-koeln.de/) project. It tracks corrections and enhancements for the digitization of Friedrich Knauer's *Sanskrit-Russian Vocabulary* (1908), a 3,271-entry Sanskrit-Russian lexicon extracted from his *Учебник санскритского языка* (Sanskrit Manual). The converted text is in [kna_01](https://github.com/sanskrit-lexicon/KNA/tree/main/kna_01) and has not been added to `csl-orig` yet; this repo also holds documentation, citation metadata, and issue tracking.
 
 ## Contents
 
@@ -93,7 +93,7 @@ No closed issues yet.
 
 ## Usage example
 
-`kna.txt` is not in this repo — it lives in the sibling `csl-orig` repo (see [CLAUDE.md § Dependencies](https://github.com/sanskrit-lexicon/KNA/blob/main/CLAUDE.md#dependencies) for the exact path) and is illustrated in [CLAUDE.md § Annotated Example Entry](https://github.com/sanskrit-lexicon/KNA/blob/main/CLAUDE.md#annotated-example-entry) with the format's own reference entry (headword *aṃśa*, Russian gloss "плечо; доля; часть"):
+`kna.txt` will live in the sibling `csl-orig` repo; until then the text is in `kna_01/kna_01.txt` (see [CLAUDE.md § Dependencies](https://github.com/sanskrit-lexicon/KNA/blob/main/CLAUDE.md#dependencies) for the exact path) and is illustrated in [CLAUDE.md § Annotated Example Entry](https://github.com/sanskrit-lexicon/KNA/blob/main/CLAUDE.md#annotated-example-entry) with the format's own reference entry (headword *aṃśa*, Russian gloss "плечо; доля; часть"):
 
 ```
 <L>42<pc>5,1<k1>aMSa<k2>aMSa
